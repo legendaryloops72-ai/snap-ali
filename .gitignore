@@ -1,0 +1,14 @@
+# Gradle and Kotlin caches
+.gradle/
+.kotlin/
+**/build/
+
+# Android Studio / local machine settings
+.idea/
+*.iml
+local.properties
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
